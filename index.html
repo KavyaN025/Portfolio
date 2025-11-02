@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kavya Namburi - Computer Science student portfolio showcasing projects, skills, and achievements">
+    <meta name="keywords" content="Kavya Namburi, VNIT, Computer Science, Portfolio, Web Developer">
+    <title>Kavya Namburi - Portfolio</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="preconnect" href="https://images.unsplash.com">
+    
+    <link rel="preload" href="styles.css" as="style">
+    
+   
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+    
+    <link rel="stylesheet" href="styles.min.css">
+
+    
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Italianno&display=swap" as="style">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Italianno&display=swap">
+    
+    <link rel="preload" as="image" href="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1920&q=80">
+    <meta http-equiv="Cache-Control" content="max-age=31536000">
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="logo">
+            <div class="logo-avatar"></div>
+            Kavya Namburi
+        </div>
+        <div class="hamburger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <nav class="nav-menu" id="navMenu">
+            <a onclick="scrollToSlide(0); closeMenu()">Home</a>
+            <a onclick="scrollToSlide(2); closeMenu()">About</a>
+            <a onclick="scrollToSlide(3); closeMenu()">Education</a>
+            <a onclick="scrollToSlide(4); closeMenu()">Skills</a>
+            <a onclick="scrollToSlide(5); closeMenu()">Projects</a>
+            <a onclick="scrollToSlide(6); closeMenu()">Awards</a>
+            <a onclick="scrollToSlide(7); closeMenu()">Contact</a>
+            <div class="theme-toggle" onclick="toggleTheme()">
+                <div class="theme-toggle-slider"></div>
+            </div>
+        </nav>
+    </header>
+
+    <button class="scroll-top" onclick="scrollToSlide(0)">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <div class="container" id="container">
+        <div class="slide hero-slide">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1920&q=80" class="hero-bg-image" alt="Hero Background">
+            <div class="hero-content">
+                <h1>Technical</h1>
+                <h2>portfolio</h2>
+            </div>
+        </div>
+
+        <div class="slide intro-slide">
+            <div class="intro-content">
+                <div class="intro-text">
+                    <h1>intro-<br>duction</h1>
+                    <p>A third-year B.Tech student at Visvesvaraya National Institute of Technology, Nagpur, specializing in Computer Science and Engineering.</p>
+                    <p>When I'm not coding, you'll find me strategizing over a chessboard, competing in table tennis, or immersed in the melodious world of Carnatic music.</p>
+
+                </div>
+                <div class="intro-image-container">
+                    <img loading="lazy" src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1200&q=80" class="intro-image" alt="Technology">
+                </div>
+            </div>
+        </div>
+
+        <div class="slide about-slide">
+            <div class="about-content">
+                <div class="about-left">
+                    <div class="about-image">
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1200&q=80" alt="About">
+                    </div>
+                </div>
+                <div class="about-right">
+                    <h1>hello, i'm<br>kavya<br>namburi!</h1>
+                    <p>A passionate problem solver and technology enthusiast pursuing Computer Science Engineering at one of India's premier technical institutions, VNIT Nagpur.</p>
+                    <p>I thrive on transforming complex challenges into elegant solutions through code. My journey spans from low-level data structures to modern web applications, always driven by curiosity and a love for continuous learning.</p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <h3>7.4</h3>
+                            <p>Current CGPA</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>96.8%</h3>
+                            <p>Class X (CBSE)</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>89.6%</h3>
+                            <p>Class XII (CBSE)</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>2027</h3>
+                            <p>Expected Graduation</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide education-slide">
+            <div class="education-content">
+                <div class="education-left">
+                    <div class="education-image">
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1200&q=80" alt="Education">
+                    </div>
+                </div>
+                <div class="education-right">
+                    <h1>my<br>education</h1>
+                    <div class="education-item">
+                        <h3>Visvesvaraya National Institute of Technology, Nagpur</h3>
+                        <div class="years">[2023 - 2027]</div>
+                    </div>
+                    <div class="education-item">
+                        <h3>Bharatiya Vidya Bhavan's Public School</h3>
+                        <div class="years">[2021 - 2023]</div>
+                    </div>
+                    <div class="education-item">
+                        <h3>Bharatiya Vidya Bhavan's Atmakuri Rama Rao School</h3>
+                        <div class="years">[2019 - 2021]</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide skills-slide">
+            <div class="skills-content">
+                <div class="skills-left">
+                    <h1>my<br>technical<br>skills</h1>
+                    <p>A comprehensive toolkit spanning from low-level programming to modern web technologies.</p>
+                    <div class="skills-grid">
+                        <div class="skill-category">
+                            <h3>Programming Languages</h3>
+                            <p>C/C++ (Intermediate), Python (Beginner), JavaScript (Beginner), HTML & CSS (Intermediate)</p>
+                        </div>
+                        <div class="skill-category">
+                            <h3>Developer Tools</h3>
+                            <p>MySQL Workbench, Git & GitHub, Canvas API, VS Code, Bootstrap</p>
+                        </div>
+                        <div class="skill-category">
+                            <h3>Core Competencies</h3>
+                            <p>Data Structures & Algorithms, Object Oriented Methodology, Database Management</p>
+                        </div>
+                        <div class="skill-category">
+                            <h3>Databases</h3>
+                            <p>MySQL (RDBMS - Intermediate)</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="skills-right">
+                    <div class="skills-image">
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1200&q=80" alt="Skills">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide projects-slide">
+            <div class="projects-header-text">
+                <h1>PROJECT PORTFOLIO</h1>
+            </div>
+            <div class="projects-grid">
+                <div class="project-arch" onclick="openProjectModal('expense')">
+                    <div class="project-arch-shape">
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&q=80" class="project-arch-bg" alt="Expense Tracking">
+                        <div class="project-arch-content">
+                            <h3>Expense Tracking</h3>
+                            <p>AVL, B & B+ Trees</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-arch" onclick="openProjectModal('calculator')">
+                    <div class="project-arch-shape">
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1587620962725-abab7fe55159?w=800&q=80" class="project-arch-bg" alt="Calculator">
+                        <div class="project-arch-content">
+                            <h3>1024-bit Calc</h3>
+                            <p>Big Integer Arithmetic</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-arch" onclick="openProjectModal('game')">
+                    <div class="project-arch-shape">
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=800&q=80" class="project-arch-bg" alt="Space Invaders">
+                        <div class="project-arch-content">
+                            <h3>Space Invaders</h3>
+                            <p>2D Browser Game</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide awards-slide">
+            <div class="awards-content">
+                <div class="awards-left">
+                    <div class="awards-image">
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?w=1200&q=80" alt="Awards">
+                    </div>
+                </div>
+                <div class="awards-right">
+                    <h1>awards &<br>recognition</h1>
+                    <div class="award-item">
+                        <h3>School Topper in Chemistry & Physics</h3>
+                        <div class="year">2023</div>
+                        <p>Achieved highest marks in Chemistry and Physics at Bharatiya Vidya Bhavan's Public School, CBSE Board Exam.</p>
+                    </div>
+                    <div class="award-item">
+                        <h3>Bronze Medal - Table Tennis Competition</h3>
+                        <div class="year">2018-2019</div>
+                        <p>Won Bronze Medal in Table Tennis competition organized by Sports for All, Hyderabad.</p>
+                    </div>
+                    <div class="award-item">
+                        <h3>Fourth Place - The Hindu Chess Competition</h3>
+                        <div class="year">2018</div>
+                        <p>Recognized for Fourth place in Chess competition conducted by The Hindu newspaper.</p>
+                    </div>
+                    <div class="award-item">
+                        <h3>Event Manager - BlitzKrieg Chess Club</h3>
+                        <div class="year">Aug 2024 - Feb 2025</div>
+                        <p>Successfully organized and managed chess tournaments and events at VNIT Nagpur.</p>
+                    </div>
+                    <div class="award-item">
+                        <h3>Carnatic Vocalist - Trained Performer</h3>
+                        <div class="year">Ongoing</div>
+                        <p>Accomplished vocalist in Carnatic classical music with years of training and performance experience.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide contact-slide">
+            <div class="contact-content">
+                <div class="contact-main">
+                    <div class="contact-section">
+                        <h3>About</h3>
+                        <p>Computer Science student at VNIT Nagpur passionate about building innovative solutions.</p>
+                    </div>
+                    <div class="contact-section">
+                        <h3>Contact</h3>
+                        <p><a href="mailto:kavyaphx@gmail.com">kavyaphx@gmail.com</a></p>
+                        <p><a href="tel:+917702163963">+91-7702163963</a></p>
+                        <p>VNIT Nagpur, Maharashtra</p>
+                    </div>
+                    <div class="contact-section">
+                        <h3>Connect</h3>
+                        <div class="social-links">
+                            <a href="https://github.com/KavyaN025" target="_blank"><i class="fab fa-github"></i></a>
+                            <a href="https://www.linkedin.com/in/kavya-n-63589a339" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="mailto:kavyaphx@gmail.com"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-bottom">
+                    <p>© 2025 Kavya Namburi. All rights reserved.</p>
+                    <p>Designed & Developed with ❤️</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="project-modal" id="modal-expense">
+        <div class="project-modal-content">
+            <button class="project-modal-close" onclick="closeProjectModal('expense')">×</button>
+            <h2>expense tracking system</h2>
+            <p class="tech-stack">Mar 2025 – Apr 2025</p>
+            <div class="tech-tags">
+                <span class="tech-tag">C</span>
+                <span class="tech-tag">AVL Trees</span>
+                <span class="tech-tag">B Trees</span>
+                <span class="tech-tag">B+ Trees</span>
+                <span class="tech-tag">File I/O</span>
+            </div>
+            <div class="project-modal-image">
+                <img loading="lazy" src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200&q=80" alt="Expense Tracking Project">
+            </div>
+            <h3>Overview</h3>
+            <p>Developed a structured expense management application for tracking individual users and family groups with layered data integrity using advanced tree data structures.</p>
+            <h3>Key Features & Implementation</h3>
+            <p>• <strong>Advanced Data Structures:</strong> Implemented AVL Trees, B Trees, and B+ Trees for efficient expense data management with logarithmic time performance for large datasets.</p>
+            <p>• <strong>CRUD Operations:</strong> Features include add, update, delete, and search functionalities ensuring optimal performance even with extensive data.</p>
+            <p>• <strong>Persistent Storage:</strong> Integrated file I/O operations for data persistence across sessions.</p>
+            <p>• <strong>Real-time Analytics:</strong> Enabled category-wise spending analysis and identification of peak expense days for better financial insights.</p>
+            <div class="project-links">
+                <a href="https://github.com/KavyaN025/Data-Structures-AVL-B-Bplus-Trees.git" target="_blank" class="project-link-btn">
+                    <i class="fab fa-github"></i>
+                    View on GitHub
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="project-modal" id="modal-calculator">
+        <div class="project-modal-content">
+            <button class="project-modal-close" onclick="closeProjectModal('calculator')">×</button>
+            <h2>1024-bit big integer calculator</h2>
+            <p class="tech-stack">Jan 2025</p>
+            <div class="tech-tags">
+                <span class="tech-tag">C</span>
+                <span class="tech-tag">Data Structures</span>
+                <span class="tech-tag">Arrays & Strings</span>
+                <span class="tech-tag">Custom Algorithms</span>
+            </div>
+            <div class="project-modal-image">
+                <img loading="lazy" src="https://images.unsplash.com/photo-1587620962725-abab7fe55159?w=1200&q=80" alt="Calculator Project">
+            </div>
+            <h3>Overview</h3>
+            <p>Built a 1024-bit integer arithmetic engine supporting addition, subtraction, and multiplication of large integers using custom data structures. Handles integer strings up to 309 digits.</p>
+            <h3>Key Features & Implementation</h3>
+            <p>• <strong>High-Precision Arithmetic:</strong> Developed custom data structures to handle operations on integers up to 1024 bits (309 decimal digits).</p>
+            <p>• <strong>Sign-Aware Operations:</strong> Implemented intelligent sign handling for positive and negative large integers across all arithmetic operations.</p>
+            <p>• <strong>User-Friendly CLI:</strong> Created an interactive command-line interface with comprehensive input validation.</p>
+            <p>• <strong>Dynamic Memory Management:</strong> Utilized dynamic digit arrays for efficient memory usage and scalability.</p>
+            <div class="project-links">
+                <a href="https://github.com/KavyaN025/Concepts-in-Programming-Language.git" target="_blank" class="project-link-btn">
+                    <i class="fab fa-github"></i>
+                    View on GitHub
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="project-modal" id="modal-game">
+        <div class="project-modal-content">
+            <button class="project-modal-close" onclick="closeProjectModal('game')">×</button>
+            <h2>2d space invaders game</h2>
+            <p class="tech-stack">May 2025</p>
+            <div class="tech-tags">
+                <span class="tech-tag">JavaScript (ES6)</span>
+                <span class="tech-tag">HTML5 Canvas</span>
+                <span class="tech-tag">OOP</span>
+                <span class="tech-tag">Event Listeners</span>
+            </div>
+            <div class="project-modal-image">
+                <img loading="lazy" src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=1200&q=80" alt="Space Invaders Game">
+            </div>
+            <h3>Overview</h3>
+            <p>Developed a browser-based 2D shooting game inspired by the classic Space Invaders using Canvas API and object-oriented JavaScript.</p>
+            <h3>Key Features & Implementation</h3>
+            <p>• <strong>Game Architecture:</strong> Built using object-oriented JavaScript (ES6) principles for clean, maintainable code structure.</p>
+            <p>• <strong>Enemy System:</strong> Implemented enemy grid generation with animated invader waves that progressively increase in difficulty.</p>
+            <p>• <strong>Player Controls:</strong> Real-time player movement system using keyboard controls with smooth, responsive handling.</p>
+            <p>• <strong>Combat Mechanics:</strong> Developed projectile firing system with accurate collision detection between player, enemies, and projectiles.</p>
+            <p>• <strong>Game Loop:</strong> Utilized requestAnimationFrame for smooth 60 FPS game rendering and animations.</p>
+            <div class="project-links">
+                <a href="https://github.com/KavyaN025/Web-Development.git" target="_blank" class="project-link-btn">
+                    <i class="fab fa-github"></i>
+                    View on GitHub
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="nav-dots">
+        <div class="nav-dot active" onclick="scrollToSlide(0)"></div>
+        <div class="nav-dot" onclick="scrollToSlide(1)"></div>
+        <div class="nav-dot" onclick="scrollToSlide(2)"></div>
+        <div class="nav-dot" onclick="scrollToSlide(3)"></div>
+        <div class="nav-dot" onclick="scrollToSlide(4)"></div>
+        <div class="nav-dot" onclick="scrollToSlide(5)"></div>
+        <div class="nav-dot" onclick="scrollToSlide(6)"></div>
+        <div class="nav-dot" onclick="scrollToSlide(7)"></div>
+    </div>
+
+    <script src="script.min.js" defer></script>
+</body>
+</html>
